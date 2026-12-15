@@ -1,8 +1,31 @@
 cff-version: 1.2.0
-title: "spAug: Spatial Transcriptomics Data Augmentation"
+title: "spAug: Understanding complementary augmentation strategies for spatial transcriptomics"
 message: "Please cite this software when using spAug."
 type: software
 version: 0.1.0
 authors:
-  - name: "spAug contributors"
-license: MIT
+  - family-names: "Cheng"
+    given-names: "Maotai"
+  - family-names: "Wang"
+    given-names: "Ruize"
+  - family-names: "Wang"
+    given-names: "Lijun"
+license:
+  - MIT
+url: "https://github.com/xSTAT-lab/spAug"
+preferred-citation:
+  type: article
+  title: "spAug: Understanding complementary augmentation strategies for spatial transcriptomics"
+  authors:
+    - family-names: "Cheng"
+      given-names: "Maotai"
+    - family-names: "Wang"
+      given-names: "Ruize"
+    - family-names: "Wang"
+      given-names: "Lijun"
+  year: 2026
+  month: 12
+  journal: "Statistical Learning and Data Science"
+  issn: "3051-3901"
+  doi: "10.1016/j.slads.2026.100042"
+  start: "100042"

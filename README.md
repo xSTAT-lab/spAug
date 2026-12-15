@@ -1,6 +1,6 @@
 # spAug
 
-> Cheng, M., Wang, R., & Wang, L. (2026). spAug: Understanding Complementary Augmentation Strategies for Spatial Transcriptomics. Statistical Learning and Data Science Section D. https://openreview.net/forum?id=vSsi8P1jEe
+> Cheng, M., Wang, R., & Wang, L. (2026). spAug: Understanding complementary augmentation strategies for spatial transcriptomics. *Statistical Learning and Data Science*, 100042. https://doi.org/10.1016/j.slads.2026.100042
 
 
 spAug provides two complementary routes for spatial transcriptomics data
